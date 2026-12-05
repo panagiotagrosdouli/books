@@ -1,27 +1,27 @@
-# Emma Lk — Fiction for the Curious
+# Emma Lk — Author & Fiction Writer
 
-An English-language author portfolio containing **18 catalogued stories** across four collections. The public catalogue is maintained in [books.json](books.json), and the static site is [index.html](index.html).
+Static, English-language author website deployed through GitHub Pages. The catalogue currently contains 43 records across 6 collections. All records remain in books.json, the source of truth.
 
-## Wattpad catalogue status
+## Runtime architecture
 
-Author profile: https://www.wattpad.com/user/user34912981
+- index.html: semantic page shell and hash routes
+- author-v4.js: catalogue loading, rendering, routing
+- author-experience.js: saved books, atlas, motion controls
+- reading-engine.js: deterministic catalogue-based recommendations
+- reading-room.js: reading guide interaction
+- catalogue-experience.js: catalogue sort/filter/view, detail enrichment, atlas controls
+- design-system.css: shared final visual identity and component styles
+- Other CSS files: existing base and component styles
+- site-source/public: original cover assets
 
-The 18 records were compiled from this repository's existing portfolio, **not directly verified against Wattpad**. Each record includes `verifiedOnWattpad: false` and `wattpadStoryUrl: null` until an actual story URL can be confirmed. Do not claim that these are all currently published Wattpad works.
+## Local development
 
-On the site, story links take visitors to the author's profile and provide a **title search on Wattpad**, not a verified direct story page. Search results might include other authors' works.
+Run `python -m http.server 8000` from the repository root, then open http://localhost:8000. Do not open index.html via file:// because the catalogue is loaded using fetch.
 
-To complete an accurate sync:
-1. Obtain the public Wattpad story URLs from the author's profile or export.
-2. Match each published story against `books.json` by title and author; add missing titles only when verified.
-3. Set `wattpadStoryUrl` to the confirmed direct link and `verifiedOnWattpad` to `true`.
-4. Update `index.html` and the original source together so its links stay consistent.
+## Publishing and content
 
-## GitHub Pages
+GitHub Pages: main branch, root folder. Preserve unique title slugs and existing cover paths. Verify Wattpad story URLs before marking records verified. Unverified records link to the author profile, not invented story URLs. Journal entries and excerpts require author-supplied content. Contact currently uses the public Wattpad profile.
 
-In **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/(root)`. The root `index.html` is the static page. Book covers are stored in `site-source/public/`. All 18 catalogued cover paths currently match repository files.
+## Verification
 
-The public GitHub Pages deployment has not been independently verified.
-
-## Source
-
-`site-source/` contains the original web app source, configuration and assets.
+Run the repository checks using `node --test tests/catalogue.test.cjs`. These tests cover data integrity and the recommendation engine, not visual/browser quality. The site uses local storage for reading lists and has no external AI API or secret keys. Lighthouse targets, WCAG conformance, cross-browser behaviour and live deployment require independent browser testing. Hash routes are not separate crawlable HTML documents; the sitemap lists the canonical root. The original source under site-source is retained but root files are the currently maintained deployed implementation.
