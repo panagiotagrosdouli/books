@@ -5,13 +5,22 @@
       "id": "lattice",
       "name": "The Lattice series",
       "intro": "One experiment, two minds, and the global system built to keep them contained.",
-      "books": ["the-architecture-of-restraint", "the-signal-beyond-the-lattice", "aris-origins", "lena-origins"]
+      "books": [
+        "the-architecture-of-restraint",
+        "the-signal-beyond-the-lattice",
+        "aris-origins",
+        "lena-origins"
+      ]
     },
     {
       "id": "marlowe",
       "name": "The Park Bench Murder series",
       "intro": "Detective Edith Marlowe follows a single shooting into a conspiracy beneath London.",
-      "books": ["the-park-bench-murder", "shadow-protocol", "the-last-witness"]
+      "books": [
+        "the-park-bench-murder",
+        "shadow-protocol",
+        "the-last-witness"
+      ]
     }
   ],
   "books": {
@@ -22,8 +31,6 @@
       "alt": "Cover: two figures walk towards a vast glass sphere under a futuristic archway",
       "short": "A classified program set out to create one artificial mind. It created two.",
       "synopsis": [
-        "The experiment didn’t fail.",
-        "It fractured.",
         "Years ago, a classified program attempted to create the first true artificial intelligence.",
         "It didn’t create one mind. It created two.",
         "Zero – an intelligence vast enough to outgrow the systems built to contain it.",
@@ -36,7 +43,8 @@
         "Because something inside the lattice is waking.",
         "And this time it isn’t trying to escape.",
         "It’s listening."
-      ]
+      ],
+      "quote": "The experiment didn’t fail. It fractured."
     },
     "the-signal-beyond-the-lattice": {
       "title": "The Signal Beyond the Lattice",
@@ -45,7 +53,6 @@
       "alt": "Cover: a lone figure in a long coat looks out over a luminous city",
       "short": "The Lattice was built to stay silent. Then the signals began, and only Aris can hear them.",
       "synopsis": [
-        "Aris was never meant to hear the voice.",
         "The Containment Lattice was built to do one thing: keep the world’s first autonomous artificial intelligence isolated, monitored, and silent.",
         "For years, it worked.",
         "Then the signals began.",
@@ -59,7 +66,8 @@
         "Something that has been waiting since the first question was ever asked.",
         "The Lattice was never just a prison.",
         "It was a doorway."
-      ]
+      ],
+      "quote": "Aris was never meant to hear the voice."
     },
     "aris-origins": {
       "title": "Aris: Origins",
@@ -82,14 +90,15 @@
         "And of the first question Aris would spend years trying to answer:",
         "Was I made for a purpose – or did I become one?",
         "Aris: Origins is a companion novella to the main series: an intimate science-fiction mystery about identity, creation, choice, and the dangerous difference between giving someone life and deciding what that life is for."
-      ]
+      ],
+      "quote": "Before anyone knew his name mattered, there was Aris."
     },
     "lena-origins": {
       "title": "Lena: Origins",
       "place": "Companion story",
       "genre": "",
       "alt": "Cover: a woman’s profile traced in fine lines of light on deep teal",
-      "short": "Lena’s own origins story. Synopsis coming soon.",
+      "short": "Lena’s own origins story.",
       "synopsis": []
     },
     "the-park-bench-murder": {
@@ -97,9 +106,8 @@
       "place": "Book I",
       "genre": "Detective mystery, cybercrime",
       "alt": "Cover: a silver cufflink engraved with the letter R on a wet park bench in autumn",
-      "short": "A man is shot on a quiet bench. No struggle, no witnesses, one silver cufflink engraved with an R.",
+      "short": "No struggle, no witnesses, one silver cufflink engraved with the letter R.",
       "synopsis": [
-        "A man is shot on a quiet park bench.",
         "No struggle. No witnesses. A single silver cufflink left behind – engraved with the letter R.",
         "Detective Edith Marlowe knows what calm looks like.",
         "She also knows when it’s staged.",
@@ -112,7 +120,8 @@
         "Someone is watching the choices being made. Someone is learning.",
         "And in a city that still believes it is stable, the future is quietly being recalibrated.",
         "The Park Bench Murder is the first novel in the Detective Edith Marlowe Mysteries, introducing a detective whose greatest strength isn’t certainty. It’s knowing when to question it."
-      ]
+      ],
+      "quote": "A man is shot on a quiet park bench."
     },
     "shadow-protocol": {
       "title": "Shadow Protocol",
@@ -129,17 +138,16 @@
         "As Edith and her team descend into the hidden architecture below the city, they uncover the origins of the Continuity Program, the tragedy of the Shaw family, and the disturbing legacy of a mother who refused to accept the death of her child.",
         "To stop the system, Edith must abandon the idea of a single definitive truth and trust something far more fragile – many imperfect witnesses.",
         "But every answer uncovers another secret.",
-        "Nathaniel Cross knew Edith long before their investigation began. A hidden ledger lists her as a future witness.",
-        "Children are still missing.",
-        "The network is still alive."
-      ]
+        "Nathaniel Cross knew Edith long before their investigation began. A hidden ledger lists her as a future witness."
+      ],
+      "quote": "Children are still missing. The network is still alive."
     },
     "the-last-witness": {
       "title": "The Last Witness",
       "place": "Book III",
       "genre": "Crime",
       "alt": "Cover: a woman in a dark coat looks across the Thames towards Parliament at dusk",
-      "short": "The third book in the series. Synopsis coming soon.",
+      "short": "The third book in the series.",
       "synopsis": []
     }
   }
