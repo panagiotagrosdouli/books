@@ -15,45 +15,94 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg">
 <link rel="preload" href="assets/fonts/forum.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=3">
+<script src="assets/site.js?v=3" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Emma Lk","jobTitle":"Author","url":"https://panagiotagrosdouli.github.io/books/","sameAs":["https://www.wattpad.com/user/user34912981"]}</script>
 <script>/* Old #book/... links keep working. */
 (function(){var m={'the-architecture-of-restraint':1,'aris-origins':1,'lena-origins':1,'the-park-bench-murder':1,'the-last-witness':1,'book-ii-the-signal-beyond-the-lattice':'the-signal-beyond-the-lattice','book-ii-shadow-protocol':'shadow-protocol'},s=location.hash.replace('#book/','');if(location.hash.indexOf('#book/')===0&&Object.prototype.hasOwnProperty.call(m,s))location.replace('books/'+(m[s]===1?s:m[s])+'.html')})();</script>
 </head>
 <body class="home">
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><nav aria-label="Main"><a href="#about">About</a><a href="https://www.wattpad.com/user/user34912981">Wattpad</a></nav></header>
+<header class="top"><nav aria-label="Main"><a href="#about">About</a><span><button class="sound" type="button" aria-pressed="false" hidden>Sound</button><a href="https://www.wattpad.com/user/user34912981">Wattpad</a></span></nav></header>
 <main id="main" tabindex="-1">
 <div class="hero">
 <h1><span>Emma</span> <span>Lk</span></h1>
-<a class="side lattice" href="#lattice"><img src="assets/scenes/lattice.webp" alt="" width="1024" height="895" fetchpriority="high"><span class="label"><strong>The Lattice series</strong><span>One experiment, two minds, and the global system built to keep them contained.</span></span></a>
-<a class="side marlowe" href="#marlowe"><img src="assets/scenes/marlowe.webp" alt="" width="1024" height="1035" fetchpriority="high"><span class="label"><strong>The Park Bench Murder series</strong><span>Detective Edith Marlowe follows a single shooting into a conspiracy beneath London.</span></span></a>
+<a class="side lattice" href="#enter-lattice"><img src="assets/scenes/lattice.webp" srcset="assets/scenes/lattice-s.webp 1000w, assets/scenes/lattice.webp 1900w" sizes="60vw" alt="" fetchpriority="high"><canvas data-fx="signal" aria-hidden="true"></canvas><span class="label"><strong>The Lattice series</strong><span>One experiment, two minds, and the global system built to keep them contained.</span></span></a>
+<a class="side marlowe" href="#enter-marlowe"><img src="assets/scenes/marlowe.webp" srcset="assets/scenes/marlowe-s.webp 1000w, assets/scenes/marlowe.webp 1900w" sizes="60vw" alt="" fetchpriority="high"><canvas data-fx="rain" aria-hidden="true"></canvas><span class="label"><strong>The Park Bench Murder series</strong><span>Detective Edith Marlowe follows a single shooting into a conspiracy beneath London.</span></span></a>
 </div>
-<section class="series lattice" id="lattice" aria-labelledby="lattice-title">
+<section class="story lattice" id="enter-lattice" data-world="lattice" aria-label="From The Signal Beyond the Lattice">
+<div class="pin">
+<img src="assets/scenes/doorway.webp" srcset="assets/scenes/doorway-s.webp 1000w, assets/scenes/doorway.webp 1900w" sizes="100vw" alt="" class="near" loading="lazy">
+<canvas data-fx="signal" aria-hidden="true"></canvas>
+<blockquote><p>Aris was never meant to hear the voice.</p>
+<p>Then the signals began.</p>
+<p>The Lattice was never just a prison.</p>
+<p>It was a doorway.</p>
+<cite><a href="books/the-signal-beyond-the-lattice.html">The Signal Beyond the Lattice</a></cite></blockquote>
+</div>
+</section>
+<section class="series lattice" id="lattice" data-world="lattice" aria-labelledby="lattice-title">
 <h2 id="lattice-title">The Lattice series</h2>
 <ol class="books two">
-<li class="book"><a href="books/the-architecture-of-restraint.html"><span class="cover"><img src="covers/the-architecture-of-restraint.webp" srcset="covers/the-architecture-of-restraint-s.webp 360w, covers/the-architecture-of-restraint.webp 720w" sizes="(max-width:48rem) 45vw, 22rem" width="720" height="1125" alt="Cover: two figures walk towards a vast glass sphere under a futuristic archway" loading="lazy" decoding="async"></span>
+<li class="book"><a href="books/the-architecture-of-restraint.html"><span class="bk" style="--spine:#5b6673;--on-spine:#f0ece4;view-transition-name:the-architecture-of-restraint"><span class="bk-in">
+<span class="back" aria-hidden="true"><q>The experiment didn’t fail. It fractured.</q></span><span class="edge" aria-hidden="true"></span><span class="top" aria-hidden="true"></span>
+<span class="spine" aria-hidden="true"><b>The Architecture of Restraint</b><i>Emma Lk</i></span>
+<span class="front"><img src="covers/the-architecture-of-restraint.webp" srcset="covers/the-architecture-of-restraint-s.webp 360w, covers/the-architecture-of-restraint.webp 720w" sizes="(max-width:48rem) 45vw, 22rem" width="720" height="1125" alt="Cover: two figures walk towards a vast glass sphere under a futuristic archway" loading="lazy" decoding="async"></span>
+</span></span>
 <span class="text"><span class="place">Book I</span><strong>The Architecture of Restraint</strong><span>A classified program set out to create one artificial mind. It created two.</span></span></a></li>
-<li class="book"><a href="books/the-signal-beyond-the-lattice.html"><span class="cover"><img src="covers/the-signal-beyond-the-lattice.webp" srcset="covers/the-signal-beyond-the-lattice-s.webp 360w, covers/the-signal-beyond-the-lattice.webp 720w" sizes="(max-width:48rem) 45vw, 22rem" width="720" height="1125" alt="Cover: a lone figure in a long coat looks out over a luminous city" loading="lazy" decoding="async"></span>
+<li class="book"><a href="books/the-signal-beyond-the-lattice.html"><span class="bk" style="--spine:#16233a;--on-spine:#f0ece4;view-transition-name:the-signal-beyond-the-lattice"><span class="bk-in">
+<span class="back" aria-hidden="true"><q>Aris was never meant to hear the voice.</q></span><span class="edge" aria-hidden="true"></span><span class="top" aria-hidden="true"></span>
+<span class="spine" aria-hidden="true"><b>The Signal Beyond the Lattice</b><i>Emma Lk</i></span>
+<span class="front"><img src="covers/the-signal-beyond-the-lattice.webp" srcset="covers/the-signal-beyond-the-lattice-s.webp 360w, covers/the-signal-beyond-the-lattice.webp 720w" sizes="(max-width:48rem) 45vw, 22rem" width="720" height="1125" alt="Cover: a lone figure in a long coat looks out over a luminous city" loading="lazy" decoding="async"></span>
+</span></span>
 <span class="text"><span class="place">Book II</span><strong>The Signal Beyond the Lattice</strong><span>The Lattice was built to stay silent. Then the signals began, and only Aris can hear them.</span></span></a></li>
 </ol>
 <h3>Companion stories</h3>
 <ul class="books small">
-<li class="book"><a href="books/aris-origins.html"><span class="cover"><img src="covers/aris-origins.webp" srcset="covers/aris-origins-s.webp 360w, covers/aris-origins.webp 720w" sizes="12rem" width="720" height="1125" alt="Cover: a figure eight drawn in fine teal lines, breaking apart on one side" loading="lazy" decoding="async"></span>
+<li class="book"><a href="books/aris-origins.html"><span class="bk" style="--spine:#d8dcdc;--on-spine:#14303c;view-transition-name:aris-origins"><span class="bk-in">
+<span class="back" aria-hidden="true"><q>Before anyone knew his name mattered, there was Aris.</q></span><span class="edge" aria-hidden="true"></span><span class="top" aria-hidden="true"></span>
+<span class="spine" aria-hidden="true"><b>Aris: Origins</b><i>Emma Lk</i></span>
+<span class="front"><img src="covers/aris-origins.webp" srcset="covers/aris-origins-s.webp 360w, covers/aris-origins.webp 720w" sizes="12rem" width="720" height="1125" alt="Cover: a figure eight drawn in fine teal lines, breaking apart on one side" loading="lazy" decoding="async"></span>
+</span></span>
 <span class="text"><span class="place">Companion novella</span><strong>Aris: Origins</strong><span>A question appears on a dead monitor: who is Aris? He does not exist yet.</span></span></a></li>
-<li class="book"><a href="books/lena-origins.html"><span class="cover"><img src="covers/lena-origins.webp" srcset="covers/lena-origins-s.webp 360w, covers/lena-origins.webp 720w" sizes="12rem" width="720" height="1125" alt="Cover: a woman’s profile traced in fine lines of light on deep teal" loading="lazy" decoding="async"></span>
+<li class="book"><a href="books/lena-origins.html"><span class="bk" style="--spine:#0d2129;--on-spine:#f0ece4;view-transition-name:lena-origins"><span class="bk-in">
+<span class="back" aria-hidden="true"><q>Lena’s own origins story.</q></span><span class="edge" aria-hidden="true"></span><span class="top" aria-hidden="true"></span>
+<span class="spine" aria-hidden="true"><b>Lena: Origins</b><i>Emma Lk</i></span>
+<span class="front"><img src="covers/lena-origins.webp" srcset="covers/lena-origins-s.webp 360w, covers/lena-origins.webp 720w" sizes="12rem" width="720" height="1125" alt="Cover: a woman’s profile traced in fine lines of light on deep teal" loading="lazy" decoding="async"></span>
+</span></span>
 <span class="text"><span class="place">Companion story</span><strong>Lena: Origins</strong><span>Lena’s own origins story. Synopsis coming soon.</span></span></a></li>
 </ul>
 </section>
-<figure class="doorway"><img src="assets/scenes/doorway.webp" alt="" width="982" height="930" loading="lazy"><blockquote>The Lattice was never just a prison. It was a doorway.<cite><a href="books/the-signal-beyond-the-lattice.html">The Signal Beyond the Lattice</a></cite></blockquote></figure>
-<section class="series marlowe" id="marlowe" aria-labelledby="marlowe-title">
+<section class="story marlowe" id="enter-marlowe" data-world="marlowe" aria-label="From The Park Bench Murder">
+<div class="pin">
+<img src="assets/scenes/marlowe.webp" srcset="assets/scenes/marlowe-s.webp 1000w, assets/scenes/marlowe.webp 1900w" sizes="100vw" alt="" class="far" loading="lazy"><img src="assets/scenes/cufflink.webp" srcset="assets/scenes/cufflink-s.webp 1000w, assets/scenes/cufflink.webp 1900w" sizes="100vw" alt="" class="near" loading="lazy">
+<canvas data-fx="rain" aria-hidden="true"></canvas>
+<blockquote><p>A man is shot on a quiet park bench.</p>
+<p>No struggle. No witnesses.</p>
+<p>A single silver cufflink left behind – engraved with the letter R.</p>
+<cite><a href="books/the-park-bench-murder.html">The Park Bench Murder</a></cite></blockquote>
+</div>
+</section>
+<section class="series marlowe" id="marlowe" data-world="marlowe" aria-labelledby="marlowe-title">
 <h2 id="marlowe-title">The Park Bench Murder series</h2>
 <ol class="books three">
-<li class="book"><a href="books/the-park-bench-murder.html"><span class="cover"><img src="covers/the-park-bench-murder.webp" srcset="covers/the-park-bench-murder-s.webp 360w, covers/the-park-bench-murder.webp 720w" sizes="(max-width:48rem) 45vw, 22rem" width="720" height="1125" alt="Cover: a silver cufflink engraved with the letter R on a wet park bench in autumn" loading="lazy" decoding="async"></span>
+<li class="book"><a href="books/the-park-bench-murder.html"><span class="bk" style="--spine:#2a2d36;--on-spine:#f0ece4;view-transition-name:the-park-bench-murder"><span class="bk-in">
+<span class="back" aria-hidden="true"><q>A man is shot on a quiet park bench.</q></span><span class="edge" aria-hidden="true"></span><span class="top" aria-hidden="true"></span>
+<span class="spine" aria-hidden="true"><b>The Park Bench Murder</b><i>Emma Lk</i></span>
+<span class="front"><img src="covers/the-park-bench-murder.webp" srcset="covers/the-park-bench-murder-s.webp 360w, covers/the-park-bench-murder.webp 720w" sizes="(max-width:48rem) 45vw, 22rem" width="720" height="1125" alt="Cover: a silver cufflink engraved with the letter R on a wet park bench in autumn" loading="lazy" decoding="async"></span>
+</span></span>
 <span class="text"><span class="place">Book I</span><strong>The Park Bench Murder</strong><span>No struggle, no witnesses, one silver cufflink engraved with the letter R.</span></span></a></li>
-<li class="book"><a href="books/shadow-protocol.html"><span class="cover"><img src="covers/shadow-protocol.webp" srcset="covers/shadow-protocol-s.webp 360w, covers/shadow-protocol.webp 720w" sizes="(max-width:48rem) 45vw, 22rem" width="720" height="1125" alt="Cover: a child silhouetted inside a cracked crown above the Houses of Parliament" loading="lazy" decoding="async"></span>
+<li class="book"><a href="books/shadow-protocol.html"><span class="bk" style="--spine:#23262c;--on-spine:#f0ece4;view-transition-name:shadow-protocol"><span class="bk-in">
+<span class="back" aria-hidden="true"><q>Children are still missing. The network is still alive.</q></span><span class="edge" aria-hidden="true"></span><span class="top" aria-hidden="true"></span>
+<span class="spine" aria-hidden="true"><b>Shadow Protocol</b><i>Emma Lk</i></span>
+<span class="front"><img src="covers/shadow-protocol.webp" srcset="covers/shadow-protocol-s.webp 360w, covers/shadow-protocol.webp 720w" sizes="(max-width:48rem) 45vw, 22rem" width="720" height="1125" alt="Cover: a child silhouetted inside a cracked crown above the Houses of Parliament" loading="lazy" decoding="async"></span>
+</span></span>
 <span class="text"><span class="place">Book II</span><strong>Shadow Protocol</strong><span>Children who never officially existed emerge from the shadows, and every clue leads beneath Parliament.</span></span></a></li>
-<li class="book"><a href="books/the-last-witness.html"><span class="cover"><img src="covers/the-last-witness.webp" srcset="covers/the-last-witness-s.webp 360w, covers/the-last-witness.webp 720w" sizes="(max-width:48rem) 45vw, 22rem" width="720" height="1125" alt="Cover: a woman in a dark coat looks across the Thames towards Parliament at dusk" loading="lazy" decoding="async"></span>
+<li class="book"><a href="books/the-last-witness.html"><span class="bk" style="--spine:#1c222c;--on-spine:#f0ece4;view-transition-name:the-last-witness"><span class="bk-in">
+<span class="back" aria-hidden="true"><q>The third book in the series.</q></span><span class="edge" aria-hidden="true"></span><span class="top" aria-hidden="true"></span>
+<span class="spine" aria-hidden="true"><b>The Last Witness</b><i>Emma Lk</i></span>
+<span class="front"><img src="covers/the-last-witness.webp" srcset="covers/the-last-witness-s.webp 360w, covers/the-last-witness.webp 720w" sizes="(max-width:48rem) 45vw, 22rem" width="720" height="1125" alt="Cover: a woman in a dark coat looks across the Thames towards Parliament at dusk" loading="lazy" decoding="async"></span>
+</span></span>
 <span class="text"><span class="place">Book III</span><strong>The Last Witness</strong><span>The third book in the series. Synopsis coming soon.</span></span></a></li>
 </ol>
 </section>

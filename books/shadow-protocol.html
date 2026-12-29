@@ -15,24 +15,30 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/favicon.svg">
 <link rel="preload" href="../assets/fonts/forum.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/style.css?v=3">
+<script src="../assets/site.js?v=3" defer></script>
 </head>
-<body class="marlowe">
+<body class="marlowe" data-world="marlowe">
 <a class="skip" href="#main">Skip to content</a>
 <div class="stage" style="background-image:url(../assets/scenes/shadow-protocol.webp)">
-<header class="bar"><a class="brand" href="../index.html">Emma Lk</a><nav aria-label="Main"><a href="../index.html#lattice">The Lattice</a><a href="../index.html#marlowe">Park Bench Murder</a><a href="../index.html#about">About</a></nav></header>
-<div class="lead"><span class="cover"><img src="../covers/shadow-protocol.webp" srcset="../covers/shadow-protocol-s.webp 360w, ../covers/shadow-protocol.webp 720w" sizes="(max-width:48rem) 60vw, 24rem" width="720" height="1125" alt="Cover: a child silhouetted inside a cracked crown above the Houses of Parliament" decoding="async"></span>
+<header class="bar"><a class="brand" href="../index.html">Emma Lk</a><nav aria-label="Main"><a href="../index.html#lattice">The Lattice</a><a href="../index.html#marlowe">Park Bench Murder</a><a href="../index.html#about">About</a><button class="sound" type="button" aria-pressed="false" hidden>Sound</button></nav></header>
+<canvas data-fx="rain" aria-hidden="true"></canvas>
+<div class="lead"><div class="turn"><span class="bk" style="--spine:#23262c;--on-spine:#f0ece4;view-transition-name:shadow-protocol"><span class="bk-in">
+<span class="back" aria-hidden="true"><q>Children are still missing. The network is still alive.</q></span><span class="edge" aria-hidden="true"></span><span class="top" aria-hidden="true"></span>
+<span class="spine" aria-hidden="true"><b>Shadow Protocol</b><i>Emma Lk</i></span>
+<span class="front"><img src="../covers/shadow-protocol.webp" srcset="../covers/shadow-protocol-s.webp 360w, ../covers/shadow-protocol.webp 720w" sizes="(max-width:48rem) 60vw, 24rem" width="720" height="1125" alt="Cover: a child silhouetted inside a cracked crown above the Houses of Parliament" decoding="async"></span>
+</span></span><p class="hint" aria-hidden="true">Drag to turn the book</p></div>
 <div>
 <h1>Shadow Protocol</h1>
 <p class="place">Book II, The Park Bench Murder series<br>Crime, conspiracy thriller</p>
 <p class="quote">Children are still missing. The network is still alive.</p>
-<p><a class="button" href="https://www.wattpad.com/user/user34912981">Find it on Wattpad</a></p>
+<p class="actions"><button class="button" id="open" type="button" hidden>Open the book</button><a class="button quiet" href="https://www.wattpad.com/user/user34912981">Find it on Wattpad</a></p>
 </div></div>
 </div>
 <main id="main" tabindex="-1">
 <section class="synopsis" aria-labelledby="synopsis-title">
 <h2 id="synopsis-title">The story</h2>
-<div>
+<div id="story">
 <p>Months after solving the Park Bench murders and exposing the hidden facility inside the mountain, Detective Edith Marlowe discovers that she never destroyed the conspiracy she was chasing.</p>
 <p>She destroyed only one of its many faces.</p>
 <p>As governments struggle to regain control, hospitals begin producing impossible records, missing identities reappear, and children who officially never existed emerge from the shadows. Every clue points toward a truth buried beneath the heart of London itself.</p>
@@ -47,13 +53,22 @@
 <section class="more" aria-labelledby="more-title">
 <h2 id="more-title">More in the Park Bench Murder series</h2>
 <ul class="books small">
-<li class="book"><a href="../books/the-park-bench-murder.html"><span class="cover"><img src="../covers/the-park-bench-murder.webp" srcset="../covers/the-park-bench-murder-s.webp 360w, ../covers/the-park-bench-murder.webp 720w" sizes="12rem" width="720" height="1125" alt="Cover: a silver cufflink engraved with the letter R on a wet park bench in autumn" loading="lazy" decoding="async"></span>
+<li class="book"><a href="../books/the-park-bench-murder.html"><span class="bk" style="--spine:#2a2d36;--on-spine:#f0ece4;view-transition-name:the-park-bench-murder"><span class="bk-in">
+<span class="back" aria-hidden="true"><q>A man is shot on a quiet park bench.</q></span><span class="edge" aria-hidden="true"></span><span class="top" aria-hidden="true"></span>
+<span class="spine" aria-hidden="true"><b>The Park Bench Murder</b><i>Emma Lk</i></span>
+<span class="front"><img src="../covers/the-park-bench-murder.webp" srcset="../covers/the-park-bench-murder-s.webp 360w, ../covers/the-park-bench-murder.webp 720w" sizes="12rem" width="720" height="1125" alt="Cover: a silver cufflink engraved with the letter R on a wet park bench in autumn" loading="lazy" decoding="async"></span>
+</span></span>
 <span class="text"><span class="place">Book I</span><strong>The Park Bench Murder</strong><span>No struggle, no witnesses, one silver cufflink engraved with the letter R.</span></span></a></li>
-<li class="book"><a href="../books/the-last-witness.html"><span class="cover"><img src="../covers/the-last-witness.webp" srcset="../covers/the-last-witness-s.webp 360w, ../covers/the-last-witness.webp 720w" sizes="12rem" width="720" height="1125" alt="Cover: a woman in a dark coat looks across the Thames towards Parliament at dusk" loading="lazy" decoding="async"></span>
+<li class="book"><a href="../books/the-last-witness.html"><span class="bk" style="--spine:#1c222c;--on-spine:#f0ece4;view-transition-name:the-last-witness"><span class="bk-in">
+<span class="back" aria-hidden="true"><q>The third book in the series.</q></span><span class="edge" aria-hidden="true"></span><span class="top" aria-hidden="true"></span>
+<span class="spine" aria-hidden="true"><b>The Last Witness</b><i>Emma Lk</i></span>
+<span class="front"><img src="../covers/the-last-witness.webp" srcset="../covers/the-last-witness-s.webp 360w, ../covers/the-last-witness.webp 720w" sizes="12rem" width="720" height="1125" alt="Cover: a woman in a dark coat looks across the Thames towards Parliament at dusk" loading="lazy" decoding="async"></span>
+</span></span>
 <span class="text"><span class="place">Book III</span><strong>The Last Witness</strong><span>The third book in the series. Synopsis coming soon.</span></span></a></li>
 </ul>
 </section>
 </main>
 <footer><p>Emma Lk</p><nav aria-label="Footer"><a href="../index.html#lattice">The Lattice</a><a href="../index.html#marlowe">Park Bench Murder</a><a href="../index.html#about">About</a><a href="https://www.wattpad.com/user/user34912981">Wattpad</a></nav></footer>
+<dialog id="reader" aria-label="Shadow Protocol" data-title="Shadow Protocol" data-place="Book II, The Park Bench Murder series" data-cover="../covers/shadow-protocol.webp" data-wattpad="https://www.wattpad.com/user/user34912981" data-next="the-last-witness.html" data-next-title="The Last Witness"></dialog>
 </body>
 </html>

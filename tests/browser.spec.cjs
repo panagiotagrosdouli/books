@@ -11,3 +11,20 @@ for(const url of urls)test(`${url} fits the screen and passes WCAG checks`,async
 });
 test('home lists every book',async({page})=>{await page.goto('/');await expect(page.locator('.book')).toHaveCount(Object.keys(data.books).length)});
 test('old book links redirect',async({page})=>{await page.goto('/#book/book-ii-shadow-protocol');await expect(page).toHaveURL(/books\/shadow-protocol\.html$/)});
+
+test('a book opens, turns and closes with the keyboard',async({page})=>{
+  await page.goto('/books/the-park-bench-murder.html');
+  await page.locator('#open').click();
+  await expect(page.locator('#reader')).toBeVisible();
+  await page.waitForTimeout(1900);
+  await page.keyboard.press('ArrowRight');
+  await expect(page.locator('.reader-bar p')).toContainText(/Pages? 1/);
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#reader')).toBeHidden();
+  await expect(page.locator('#open')).toBeFocused();
+});
+test('with reduced motion the scenes are still and every line shows',async({browser})=>{
+  const page=await (await browser.newContext({reducedMotion:'reduce',baseURL:'http://127.0.0.1:8000'})).newPage();
+  await page.goto('/');
+  for(const s of data.series)for(const l of s.scene.lines)await expect(page.locator('.pin p',{hasText:l})).toBeVisible();
+});

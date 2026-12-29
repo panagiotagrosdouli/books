@@ -15,24 +15,30 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/favicon.svg">
 <link rel="preload" href="../assets/fonts/forum.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/style.css?v=3">
+<script src="../assets/site.js?v=3" defer></script>
 </head>
-<body class="lattice">
+<body class="lattice" data-world="lattice">
 <a class="skip" href="#main">Skip to content</a>
 <div class="stage" style="background-image:url(../assets/scenes/aris-origins.webp)">
-<header class="bar"><a class="brand" href="../index.html">Emma Lk</a><nav aria-label="Main"><a href="../index.html#lattice">The Lattice</a><a href="../index.html#marlowe">Park Bench Murder</a><a href="../index.html#about">About</a></nav></header>
-<div class="lead"><span class="cover"><img src="../covers/aris-origins.webp" srcset="../covers/aris-origins-s.webp 360w, ../covers/aris-origins.webp 720w" sizes="(max-width:48rem) 60vw, 24rem" width="720" height="1125" alt="Cover: a figure eight drawn in fine teal lines, breaking apart on one side" decoding="async"></span>
+<header class="bar"><a class="brand" href="../index.html">Emma Lk</a><nav aria-label="Main"><a href="../index.html#lattice">The Lattice</a><a href="../index.html#marlowe">Park Bench Murder</a><a href="../index.html#about">About</a><button class="sound" type="button" aria-pressed="false" hidden>Sound</button></nav></header>
+<canvas data-fx="signal" aria-hidden="true"></canvas>
+<div class="lead"><div class="turn"><span class="bk" style="--spine:#d8dcdc;--on-spine:#14303c;view-transition-name:aris-origins"><span class="bk-in">
+<span class="back" aria-hidden="true"><q>Before anyone knew his name mattered, there was Aris.</q></span><span class="edge" aria-hidden="true"></span><span class="top" aria-hidden="true"></span>
+<span class="spine" aria-hidden="true"><b>Aris: Origins</b><i>Emma Lk</i></span>
+<span class="front"><img src="../covers/aris-origins.webp" srcset="../covers/aris-origins-s.webp 360w, ../covers/aris-origins.webp 720w" sizes="(max-width:48rem) 60vw, 24rem" width="720" height="1125" alt="Cover: a figure eight drawn in fine teal lines, breaking apart on one side" decoding="async"></span>
+</span></span><p class="hint" aria-hidden="true">Drag to turn the book</p></div>
 <div>
 <h1>Aris: Origins</h1>
 <p class="place">Companion novella, The Lattice series<br>Science fiction, mystery</p>
 <p class="quote">Before anyone knew his name mattered, there was Aris.</p>
-<p><a class="button" href="https://www.wattpad.com/user/user34912981">Find it on Wattpad</a></p>
+<p class="actions"><button class="button" id="open" type="button" hidden>Open the book</button><a class="button quiet" href="https://www.wattpad.com/user/user34912981">Find it on Wattpad</a></p>
 </div></div>
 </div>
 <main id="main" tabindex="-1">
 <section class="synopsis" aria-labelledby="synopsis-title">
 <h2 id="synopsis-title">The story</h2>
-<div>
+<div id="story">
 <p>Before the Lattice. Before the Silence became a war. Before anyone knew his name mattered.</p>
 <p>There was Aris.</p>
 <p>Daniel believed he was studying a flaw buried deep inside an experimental architecture – a space where systems that should have consumed, rejected, or overwritten one another somehow remained separate.</p>
@@ -52,15 +58,28 @@
 <section class="more" aria-labelledby="more-title">
 <h2 id="more-title">More in the Lattice series</h2>
 <ul class="books small">
-<li class="book"><a href="../books/the-architecture-of-restraint.html"><span class="cover"><img src="../covers/the-architecture-of-restraint.webp" srcset="../covers/the-architecture-of-restraint-s.webp 360w, ../covers/the-architecture-of-restraint.webp 720w" sizes="12rem" width="720" height="1125" alt="Cover: two figures walk towards a vast glass sphere under a futuristic archway" loading="lazy" decoding="async"></span>
+<li class="book"><a href="../books/the-architecture-of-restraint.html"><span class="bk" style="--spine:#5b6673;--on-spine:#f0ece4;view-transition-name:the-architecture-of-restraint"><span class="bk-in">
+<span class="back" aria-hidden="true"><q>The experiment didn’t fail. It fractured.</q></span><span class="edge" aria-hidden="true"></span><span class="top" aria-hidden="true"></span>
+<span class="spine" aria-hidden="true"><b>The Architecture of Restraint</b><i>Emma Lk</i></span>
+<span class="front"><img src="../covers/the-architecture-of-restraint.webp" srcset="../covers/the-architecture-of-restraint-s.webp 360w, ../covers/the-architecture-of-restraint.webp 720w" sizes="12rem" width="720" height="1125" alt="Cover: two figures walk towards a vast glass sphere under a futuristic archway" loading="lazy" decoding="async"></span>
+</span></span>
 <span class="text"><span class="place">Book I</span><strong>The Architecture of Restraint</strong><span>A classified program set out to create one artificial mind. It created two.</span></span></a></li>
-<li class="book"><a href="../books/the-signal-beyond-the-lattice.html"><span class="cover"><img src="../covers/the-signal-beyond-the-lattice.webp" srcset="../covers/the-signal-beyond-the-lattice-s.webp 360w, ../covers/the-signal-beyond-the-lattice.webp 720w" sizes="12rem" width="720" height="1125" alt="Cover: a lone figure in a long coat looks out over a luminous city" loading="lazy" decoding="async"></span>
+<li class="book"><a href="../books/the-signal-beyond-the-lattice.html"><span class="bk" style="--spine:#16233a;--on-spine:#f0ece4;view-transition-name:the-signal-beyond-the-lattice"><span class="bk-in">
+<span class="back" aria-hidden="true"><q>Aris was never meant to hear the voice.</q></span><span class="edge" aria-hidden="true"></span><span class="top" aria-hidden="true"></span>
+<span class="spine" aria-hidden="true"><b>The Signal Beyond the Lattice</b><i>Emma Lk</i></span>
+<span class="front"><img src="../covers/the-signal-beyond-the-lattice.webp" srcset="../covers/the-signal-beyond-the-lattice-s.webp 360w, ../covers/the-signal-beyond-the-lattice.webp 720w" sizes="12rem" width="720" height="1125" alt="Cover: a lone figure in a long coat looks out over a luminous city" loading="lazy" decoding="async"></span>
+</span></span>
 <span class="text"><span class="place">Book II</span><strong>The Signal Beyond the Lattice</strong><span>The Lattice was built to stay silent. Then the signals began, and only Aris can hear them.</span></span></a></li>
-<li class="book"><a href="../books/lena-origins.html"><span class="cover"><img src="../covers/lena-origins.webp" srcset="../covers/lena-origins-s.webp 360w, ../covers/lena-origins.webp 720w" sizes="12rem" width="720" height="1125" alt="Cover: a woman’s profile traced in fine lines of light on deep teal" loading="lazy" decoding="async"></span>
+<li class="book"><a href="../books/lena-origins.html"><span class="bk" style="--spine:#0d2129;--on-spine:#f0ece4;view-transition-name:lena-origins"><span class="bk-in">
+<span class="back" aria-hidden="true"><q>Lena’s own origins story.</q></span><span class="edge" aria-hidden="true"></span><span class="top" aria-hidden="true"></span>
+<span class="spine" aria-hidden="true"><b>Lena: Origins</b><i>Emma Lk</i></span>
+<span class="front"><img src="../covers/lena-origins.webp" srcset="../covers/lena-origins-s.webp 360w, ../covers/lena-origins.webp 720w" sizes="12rem" width="720" height="1125" alt="Cover: a woman’s profile traced in fine lines of light on deep teal" loading="lazy" decoding="async"></span>
+</span></span>
 <span class="text"><span class="place">Companion story</span><strong>Lena: Origins</strong><span>Lena’s own origins story. Synopsis coming soon.</span></span></a></li>
 </ul>
 </section>
 </main>
 <footer><p>Emma Lk</p><nav aria-label="Footer"><a href="../index.html#lattice">The Lattice</a><a href="../index.html#marlowe">Park Bench Murder</a><a href="../index.html#about">About</a><a href="https://www.wattpad.com/user/user34912981">Wattpad</a></nav></footer>
+<dialog id="reader" aria-label="Aris: Origins" data-title="Aris: Origins" data-place="Companion novella, The Lattice series" data-cover="../covers/aris-origins.webp" data-wattpad="https://www.wattpad.com/user/user34912981" data-next="lena-origins.html" data-next-title="Lena: Origins"></dialog>
 </body>
 </html>

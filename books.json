@@ -10,7 +10,17 @@
         "the-signal-beyond-the-lattice",
         "aris-origins",
         "lena-origins"
-      ]
+      ],
+      "scene": {
+        "id": "doorway",
+        "lines": [
+          "Aris was never meant to hear the voice.",
+          "Then the signals began.",
+          "The Lattice was never just a prison.",
+          "It was a doorway."
+        ],
+        "book": "the-signal-beyond-the-lattice"
+      }
     },
     {
       "id": "marlowe",
@@ -20,7 +30,16 @@
         "the-park-bench-murder",
         "shadow-protocol",
         "the-last-witness"
-      ]
+      ],
+      "scene": {
+        "id": "cufflink",
+        "lines": [
+          "A man is shot on a quiet park bench.",
+          "No struggle. No witnesses.",
+          "A single silver cufflink left behind – engraved with the letter R."
+        ],
+        "book": "the-park-bench-murder"
+      }
     }
   ],
   "books": {
@@ -44,7 +63,8 @@
         "And this time it isn’t trying to escape.",
         "It’s listening."
       ],
-      "quote": "The experiment didn’t fail. It fractured."
+      "quote": "The experiment didn’t fail. It fractured.",
+      "spine": "#5b6673"
     },
     "the-signal-beyond-the-lattice": {
       "title": "The Signal Beyond the Lattice",
@@ -67,7 +87,8 @@
         "The Lattice was never just a prison.",
         "It was a doorway."
       ],
-      "quote": "Aris was never meant to hear the voice."
+      "quote": "Aris was never meant to hear the voice.",
+      "spine": "#16233a"
     },
     "aris-origins": {
       "title": "Aris: Origins",
@@ -91,7 +112,8 @@
         "Was I made for a purpose – or did I become one?",
         "Aris: Origins is a companion novella to the main series: an intimate science-fiction mystery about identity, creation, choice, and the dangerous difference between giving someone life and deciding what that life is for."
       ],
-      "quote": "Before anyone knew his name mattered, there was Aris."
+      "quote": "Before anyone knew his name mattered, there was Aris.",
+      "spine": "#d8dcdc"
     },
     "lena-origins": {
       "title": "Lena: Origins",
@@ -99,7 +121,8 @@
       "genre": "",
       "alt": "Cover: a woman’s profile traced in fine lines of light on deep teal",
       "short": "Lena’s own origins story.",
-      "synopsis": []
+      "synopsis": [],
+      "spine": "#0d2129"
     },
     "the-park-bench-murder": {
       "title": "The Park Bench Murder",
@@ -121,7 +144,8 @@
         "And in a city that still believes it is stable, the future is quietly being recalibrated.",
         "The Park Bench Murder is the first novel in the Detective Edith Marlowe Mysteries, introducing a detective whose greatest strength isn’t certainty. It’s knowing when to question it."
       ],
-      "quote": "A man is shot on a quiet park bench."
+      "quote": "A man is shot on a quiet park bench.",
+      "spine": "#2a2d36"
     },
     "shadow-protocol": {
       "title": "Shadow Protocol",
@@ -140,7 +164,8 @@
         "But every answer uncovers another secret.",
         "Nathaniel Cross knew Edith long before their investigation began. A hidden ledger lists her as a future witness."
       ],
-      "quote": "Children are still missing. The network is still alive."
+      "quote": "Children are still missing. The network is still alive.",
+      "spine": "#23262c"
     },
     "the-last-witness": {
       "title": "The Last Witness",
@@ -148,7 +173,8 @@
       "genre": "Crime",
       "alt": "Cover: a woman in a dark coat looks across the Thames towards Parliament at dusk",
       "short": "The third book in the series.",
-      "synopsis": []
+      "synopsis": [],
+      "spine": "#1c222c"
     }
   }
 }
