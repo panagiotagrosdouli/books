@@ -10,8 +10,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/catalogue.test.cjs
-      - run: for file in *.js; do node --check "$file" || exit 1; done
+      - run: node --test tests/site.test.cjs
+      - run: node --check build.mjs
   browser:
     runs-on: ubuntu-latest
     steps:

@@ -1,0 +1,95 @@
+@font-face{font-family:Forum;src:url(fonts/forum.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Literata;src:url(fonts/literata.woff2) format("woff2");font-weight:200 900;font-display:swap}
+
+/* Two worlds: daylight over the Lattice, night over London. */
+:root,.lattice{--ground:#dce5e8;--ink:#12303d;--soft:#3d5864;--accent:#12303d;--on-accent:#eef3f4;--line:#a9bcc3}
+.marlowe{--ground:#171d29;--ink:#ece8e1;--soft:#b3b6be;--accent:#b3242d;--on-accent:#fff;--line:#434b5b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.0625rem/1.65 Literata,Georgia,serif}
+h1,h2,h3{font-family:Forum,"Times New Roman",serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0 0 1em;text-wrap:pretty}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+img{display:block;height:auto;max-width:100%}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+main:focus{outline:0}
+.skip{position:absolute;left:-999px;z-index:9;background:#fff;color:#12303d;padding:.7rem 1rem}
+.skip:focus{left:1rem;top:1rem}
+.button{display:inline-block;background:var(--accent);color:var(--on-accent);padding:.7rem 1.35rem;text-decoration:none}
+.button:hover{text-decoration:underline}
+nav a{text-decoration:none;display:inline-block;padding:.55rem 0}
+nav a:hover{text-decoration:underline}
+
+/* Home: the page is split down the middle, name included */
+.home{--split:linear-gradient(90deg,#dce5e8 50%,#171d29 50%)}
+.top{background:var(--split);font-size:.95rem}
+.top nav{display:grid;grid-template-columns:50% auto auto auto;justify-content:start;padding:1.1rem 0}
+.top a:nth-child(1){justify-self:start;margin-left:clamp(1.25rem,4vw,4rem)}
+.top a:nth-child(n+2){color:#ece8e1;margin-left:clamp(1rem,2.2vw,2.25rem)}
+.top a:nth-child(2){margin-left:clamp(1.25rem,4vw,4rem)}
+h1{font-size:clamp(3rem,6vw,4.75rem)}
+.home h1{display:grid;grid-template-columns:1fr 1fr;background:var(--split);font-size:clamp(5rem,18.2vw,19rem);line-height:.86;letter-spacing:-.02em;padding:clamp(1.5rem,4vw,3.5rem) 0 clamp(2.5rem,5vw,5rem)}
+.home h1 span:first-child{text-align:right;padding-right:.1em}
+.home h1 span:last-child{color:#ece8e1;padding-left:.1em}
+.halves{display:grid;grid-template-columns:1fr 1fr}
+.half{background:var(--ground);color:var(--ink);padding:0 clamp(1.25rem,4vw,4rem) clamp(4rem,7vw,7rem)}
+.inner{max-width:38rem}
+.marlowe .inner{margin-right:auto}
+.lattice .inner{margin-left:auto}
+.half h2{font-size:clamp(2rem,3.2vw,2.9rem)}
+.intro{color:var(--soft);margin:.7rem 0 2.75rem;max-width:32rem;min-height:3.3em}
+.books{list-style:none;margin:0;padding:0;display:grid;gap:2.75rem}
+.book a{display:grid;grid-template-columns:minmax(0,11.5rem) 1fr;gap:1.75rem;align-items:center;text-decoration:none}
+.book img{width:100%;aspect-ratio:16/25;object-fit:cover}
+.book h3{font-size:clamp(1.5rem,2.1vw,2rem)}
+.book a:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}
+.book p{margin:0;font-size:1rem;line-height:1.55}
+.book .place{color:var(--soft);margin:.45rem 0 .8rem}
+.pair{grid-template-columns:1fr 1fr;gap:1.75rem;margin-top:2.75rem;padding-top:2.75rem;border-top:1px solid var(--line)}
+.pair .book a{grid-template-columns:1fr;gap:1.1rem;align-items:start}
+.pair .book img{max-width:11.5rem}
+.about{background:#f6f8f8;color:#12303d;display:grid;grid-template-columns:1fr 1fr;padding:clamp(4rem,8vw,7rem) 0;--accent:#12303d;--on-accent:#eef3f4}
+.about h2{font-size:clamp(2.2rem,4vw,3.5rem);text-align:right;padding:0 clamp(1.25rem,4vw,4rem)}
+.about div{max-width:42rem;padding:0 clamp(1.25rem,4vw,4rem)}
+.about div p:last-child{margin:2rem 0 0}
+footer{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between;align-items:center;padding:1.5rem clamp(1.25rem,4vw,4rem);font-size:.95rem;background:var(--ground);color:var(--ink);border-top:1px solid var(--line)}
+footer p{font:400 1.4rem Forum,serif;margin:0}
+footer nav{display:flex;flex-wrap:wrap;gap:0 1.75rem}
+
+/* Book pages take the colour of their series */
+.bar{display:flex;flex-wrap:wrap;gap:0 2rem;justify-content:space-between;align-items:center;padding:1rem clamp(1.25rem,4vw,4rem);font-size:.95rem}
+.bar nav{display:flex;flex-wrap:wrap;gap:0 1.75rem}
+.brand{font:400 1.75rem Forum,serif;text-decoration:none;padding:.3rem 0}
+.detail{display:grid;grid-template-columns:16rem minmax(0,38rem);gap:clamp(2.5rem,7vw,7rem);justify-content:center;padding:clamp(2rem,6vw,5rem) clamp(1.25rem,4vw,4rem) 5rem}
+.art img{width:16rem;position:sticky;top:2rem}
+.detail .place{color:var(--soft);margin:1.1rem 0 1.75rem}
+.synopsis{margin-top:2.75rem;font-size:1.125rem;line-height:1.7}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;max-width:68rem;margin:0 auto;padding:2.5rem clamp(1.25rem,4vw,4rem) 4rem;border-top:1px solid var(--line)}
+.steps a{display:flex;gap:1.1rem;align-items:center;font:400 1.45rem/1.15 Forum,serif}
+.steps a:last-child{flex-direction:row-reverse;text-align:right}
+.steps img{width:4.5rem}
+.steps small{display:block;font:400 .95rem/1.5 Literata,serif;color:var(--soft)}
+.missing{min-height:100vh;display:grid;align-content:center;justify-items:start;gap:1rem;padding:2rem clamp(1.25rem,8vw,8rem)}
+
+@media(min-width:48.01rem) and (max-width:66rem){.half h2{min-height:2.16em}}
+@media(max-width:62rem){
+  .book a{grid-template-columns:8rem 1fr;gap:1.25rem}
+}
+@media(max-width:48rem){
+  .top,.home h1{background:#dce5e8}
+  .top nav{display:flex;flex-wrap:wrap;gap:0 1.25rem;padding:.6rem 1.25rem}
+  .top nav a:nth-child(n){margin:0;color:inherit}
+  .home h1{display:block;font-size:25vw;padding:1rem 1.25rem 2.5rem}
+  .home h1 span:nth-child(n){color:inherit;padding:0}
+  .halves,.about{grid-template-columns:1fr}
+  .half.marlowe{padding-top:3.5rem}
+  .inner{margin:0!important;max-width:none}
+  .intro{min-height:0}
+  .about h2{text-align:left;margin-bottom:1.5rem}
+  .detail{grid-template-columns:1fr;gap:2rem}
+  .steps{grid-template-columns:1fr}
+  .steps>span{display:none}
+  .steps a:last-child{flex-direction:row;text-align:left}
+  .art img{position:static;width:12rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

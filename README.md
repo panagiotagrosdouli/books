@@ -1,27 +1,14 @@
-# Emma Lk — Author & Fiction Writer
+# Emma Lk, author website
 
-Static, English-language author website deployed through GitHub Pages. The catalogue currently contains 43 records across 6 collections. All records remain in books.json, the source of truth.
+Static site for GitHub Pages (main branch, root folder). It shows seven books in two series.
 
-## Runtime architecture
+- `books.json`: the books, their order and their texts. Edit this file to change the site.
+- `build.mjs`: writes `index.html`, `404.html`, `books/*.html` and `sitemap.xml`. Run `node build.mjs` after every edit.
+- `assets/`: styles, fonts (Forum and Literata, SIL Open Font License), share image and icon.
+- `covers/`: cover images, named after the book ids.
+- `archive/all-books.json`: the full earlier catalogue of 43 books. The site does not use it.
+- `site-source/`: the original source, with all original cover files. The site does not use it.
 
-- index.html: semantic page shell and hash routes
-- author-v4.js: catalogue loading, rendering, routing
-- author-experience.js: saved books, atlas, motion controls
-- reading-engine.js: deterministic catalogue-based recommendations
-- reading-room.js: reading guide interaction
-- catalogue-experience.js: catalogue sort/filter/view, detail enrichment, atlas controls
-- design-system.css: shared final visual identity and component styles
-- Other CSS files: existing base and component styles
-- site-source/public: original cover assets
+To add a book: put its cover in `covers/<id>.webp`, add it under `books` and to a series in `books.json`, then run the build.
 
-## Local development
-
-Run `python -m http.server 8000` from the repository root, then open http://localhost:8000. Do not open index.html via file:// because the catalogue is loaded using fetch.
-
-## Publishing and content
-
-GitHub Pages: main branch, root folder. Preserve unique title slugs and existing cover paths. Verify Wattpad story URLs before marking records verified. Unverified records link to the author profile, not invented story URLs. Journal entries and excerpts require author-supplied content. Contact currently uses the public Wattpad profile.
-
-## Verification
-
-Run the repository checks using `node --test tests/catalogue.test.cjs`. These tests cover data integrity and the recommendation engine, not visual/browser quality. The site uses local storage for reading lists and has no external AI API or secret keys. Lighthouse targets, WCAG conformance, cross-browser behaviour and live deployment require independent browser testing. Hash routes are not separate crawlable HTML documents; the sitemap lists the canonical root. The original source under site-source is retained but root files are the currently maintained deployed implementation.
+Checks: `node --test tests/site.test.cjs`. Preview: `python3 -m http.server 8000`.
